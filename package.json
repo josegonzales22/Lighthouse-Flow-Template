@@ -1,0 +1,25 @@
+{
+  "name": "lighthouse-automation-template",
+  "version": "1.0.0",
+  "description": "Automation template with Puppeteer, POM and Lighthouse User Flows",
+  "type": "module",
+  "scripts": {
+    "clean": "rimraf ./logs ./html",
+    "test:all": "npm run clean && vitest run",
+    "test:desktop": "npm run clean && vitest run tests/1-desktop.spec.ts",
+    "test:mobile": "npm run clean && vitest run tests/3-mobile.spec.ts",
+    "test:tablet": "npm run clean && vitest run tests/2-tablet.spec.ts"
+  },
+  "dependencies": {
+    "lighthouse": "^12.1.0",
+    "puppeteer": "^24.3.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vitest/ui": "^4.1.9",
+    "rimraf": "^6.1.3",
+    "typescript": "5.3.3",
+    "vitest": "^4.1.9"
+  }
+}
